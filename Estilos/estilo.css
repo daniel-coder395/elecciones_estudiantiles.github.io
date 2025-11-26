@@ -1,0 +1,90 @@
+@font-face {
+    font-family: "IBM title";
+    src: url("../Tipografías/IBM_Plex_Sans/static/IBMPlexSans_Condensed-Bold.ttf") format("truetype")
+}
+@font-face {
+    font-family: "IBM menu";
+    src: url("../Tipografías/IBM_Plex_Sans/static/IBMPlexSans-Italic.ttf");
+}
+@font-face {
+    font-family: "IBM subtitle";
+    src: url("../Tipografías/IBM_Plex_Sans/static/IBMPlexSans-SemiBoldItalic.ttf") format("truetype")
+}
+@font-face {
+    font-family: "IBM body";
+    src: url("../Tipografías/IBM_Plex_Sans/static/IBMPlexSans-Thin.ttf") format("truetype")
+}
+h1 {
+    text-align:center;
+    font-size: 65px;
+    background-color: rgb(20, 60, 169);
+    padding: 1.5%;
+    margin: -1% -1% 1% -1%;
+    color: white;
+    font-family:"IBM title"
+}
+.cambio {
+    margin: 2.5% 48.5%;
+    width: 3%;
+    height: 3%;
+}
+.menu {
+    background-color: rgb(114, 153, 253);
+    font-size: 30px;
+    font-family:"IBM menu";
+    font-weight:100;
+    padding: 2%;
+    margin: 0% -1%;
+    text-align: center;
+    word-spacing: 35px;
+    position:sticky;
+    z-index: 1000;
+    top:0
+}
+a {
+    color:white;
+    text-decoration: none
+}
+a:hover {
+    color: #1f79ff;
+    text-decoration:underline
+}
+.seleccion {
+    color: black;
+}
+h2 {
+    text-align: left;
+    font-size: 35px;
+    padding: none;
+    font-weight:900;
+    color: black;
+    font-family:"IBM subtitle";
+}
+.caja {
+    margin: 0 15%;
+    font-size: 25px;
+    text-align:justify;
+    color: rgb(128, 128, 128);
+    padding: none;
+    line-height:2em;
+    font-family: "IBM body";
+    font-weight: bold
+}
+h2 {
+    margin-bottom:none
+}
+img {
+    width: 60%;
+    height: 350px;
+    margin: 0 20% 3% 20%;
+}
+.pie_página {
+    background-color:rgb(114, 153, 253);
+    margin: 1% -1% -2% -1%;
+    text-align: center;
+}
+.final {
+    width: 5%;
+    height: 15%;
+    margin-top: 4%
+}
